@@ -1,0 +1,7 @@
+bootstrap_servers: ["localhost:9092"]
+topics:
+  cloudtrail: "cloudtrail_raw"
+  okta: "okta_raw"
+  zeek: "zeek_raw"
+  firewall: "firewall_raw"
+  enriched: "atdp_enriched"

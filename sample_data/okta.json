@@ -1,0 +1,29 @@
+[
+  {
+    "published": "2025-10-19T15:02:11Z",
+    "eventType": "user.authentication.sso",
+    "actor": {
+      "alternateId": "bob@corp.local"
+    },
+    "client": {
+      "ipAddress": "45.88.22.10",
+      "userAgent": "Chrome"
+    },
+    "outcome": {
+      "result": "SUCCESS"
+    }
+  },
+  {
+    "published": "2025-10-19T15:04:50Z",
+    "eventType": "user.mfa.factor.verify",
+    "actor": {
+      "alternateId": "bob@corp.local"
+    },
+    "client": {
+      "ipAddress": "45.88.22.10"
+    },
+    "outcome": {
+      "result": "SUCCESS"
+    }
+  }
+]

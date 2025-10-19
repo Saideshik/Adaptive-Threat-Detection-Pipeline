@@ -1,0 +1,20 @@
+[
+  {
+    "ts": "2025-10-19T15:03:01Z",
+    "uid": "CHT1",
+    "id_orig_h": "10.0.0.5",
+    "id_resp_h": "45.88.22.10",
+    "method": "GET",
+    "host": "corp.internal",
+    "uri": "/login"
+  },
+  {
+    "ts": "2025-10-19T15:03:15Z",
+    "uid": "CHT2",
+    "id_orig_h": "10.0.0.5",
+    "id_resp_h": "203.0.113.42",
+    "method": "POST",
+    "host": "api.corp.local",
+    "uri": "/auth"
+  }
+]

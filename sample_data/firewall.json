@@ -1,0 +1,18 @@
+[
+  {
+    "ts": "2025-10-19T15:04:00Z",
+    "src_ip": "198.51.100.14",
+    "dst_ip": "10.0.0.7",
+    "action": "ALLOW",
+    "dst_port": 22,
+    "rule": "TEMP-SSH"
+  },
+  {
+    "ts": "2025-10-19T15:04:05Z",
+    "src_ip": "45.88.22.10",
+    "dst_ip": "10.0.0.7",
+    "action": "ALLOW",
+    "dst_port": 443,
+    "rule": "HTTPS"
+  }
+]
